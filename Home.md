@@ -10,13 +10,6 @@
   🌐 <a href="https://www.climatelivinglab.org">www.climatelivinglab.org</a>
 </p>
 
----
-
-> “We don’t build laboratories. We cultivate living systems of care, courage, and creativity.”  
-> — <em>Carolina Hedman</em>
-
----
-
 
 # 🌱 Climate Living Labs: From Seed to Shift
 
@@ -27,7 +20,7 @@
 ---
 
 > “We don’t build laboratories. We cultivate living systems of care, courage, and creativity.”  
-> — *Carolina Hedman*
+
 
 ---
 
@@ -80,7 +73,7 @@ To create a global ecosystem of **learning, experimentation, and regeneration** 
 |----------|--------|--------------|
 | 🇭🇳 **Honduras** | *Finca La Huerta Coffee Farm* | Sustainable coffee farm integrating biodiversity and regenerative innovation. |
 | 🇸🇪 **Sweden** | *Arctic Circle Regenerative Pilot* | Research-based pilot focused on circular innovation and wellbeing. |
-| 🇪🇸 **Spain** | *Andalusia Circular Hub* | Circular economy and education hub connecting academia and youth. |
+| 🇪🇸 **Spain** |             | Circular economy and education hub connecting academia and youth. |
 | 🇬🇹 **Guatemala** | *Maya Time Restoration Site – FARES Foundation* | Cultural and ecological restoration project linking heritage and climate action. |
 
 ---
