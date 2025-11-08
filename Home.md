@@ -3,7 +3,7 @@
 By Carolina Hedman
 Swedish Climate Pact Ambassador (EU) & Founder, Globalyx
 📧 caro@dtswe.com
- | 🌐 www.globalyx.com
+ | 🌐 www.climatelivinglab.org
 
 “We don’t build laboratories. We cultivate living systems of care, courage, and creativity.”
 — Carolina Hedman
