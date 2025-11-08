@@ -1,40 +1,64 @@
-# 🤝 Climate Living Labs – Collaboration Framework
+# 🤝 Expected Collaboration Framework
 
-The **Collaboration Framework** defines how Climate Living Labs (CLL) engage with Ambassadors, Partners, and Thematic Clusters to co-create, document, and expand regenerative innovation from *Seed to Shift*.
-
-> “Transformation is not built in isolation — it grows through collaboration.”  
-> — *Carolina Hedman*
+The **Climate Living Labs Collaboration Framework** defines how Ambassadors, Partners, and Clusters work together to activate, document, and scale climate action.
 
 ---
 
-## 🧩 Framework Overview
+## 🧩 1. Ambassadors
 
-Climate Living Labs operate as **ecosystems of co-creation**, connecting institutions, innovators, and communities across Europe and Latin America.  
+**Role:**  
+Co-facilitate local pilots, share best practices, and connect with municipalities, schools, and regional stakeholders.
 
-Each actor contributes to systemic transformation through education, technology, storytelling, and local activation.
-
----
-
-## 🌱 Actors & Roles
-
-| Actor | Role | Key Contribution |
-|-------|------|------------------|
-| 👥 **Ambassadors** | Co-facilitate local pilots and document practices. | Connect with municipalities, schools, and community leaders. |
-| 🤝 **Partners** | Contribute expertise, digital tools, or funding. | Support with XR, gamification, traceability, or co-financing. |
-| 🌐 **Clusters** | Form thematic working groups. | Focus on education, circular economy, food systems, and tourism. |
-| 🔁 **Cross-Regional Exchange** | Connect Europe & Latin America. | Enable shared learning, co-design, and cultural exchange. |
+**Key Actions:**  
+- Organize hybrid events and co-design sessions.  
+- Collect local data and document success stories.  
+- Mentor new ambassadors and youth leaders.
 
 ---
 
-## 🧭 Collaboration Principles
+## 🧩 2. Partners
 
-1. **Co-design before implementation** – Every action begins with inclusive dialogue.  
-2. **Education as transformation** – Learning is embedded in every phase.  
-3. **Technology with empathy** – Digital tools must empower, not replace.  
-4. **Circular impact** – Outputs are shared, reused, and adapted across regions.  
-5. **Transparency & Open Source** – Data and processes remain accessible to all collaborators.
+**Role:**  
+Bring expertise, digital tools (XR, gamification, traceability), and co-funding to accelerate implementation.
+
+**Key Actions:**  
+- Provide technology infrastructure and educational tools.  
+- Support communication, impact visualization, and media.  
+- Participate in open innovation calls and pilots.
 
 ---
 
-## 🌍 Collaboration Flow Diagram
+## 🧩 3. Clusters
+
+**Role:**  
+Establish thematic groups focused on innovation and co-design across regions.
+
+**Clusters:**  
+- Education & Youth Empowerment  
+- Circular Economy  
+- Tech for Climate  
+- Food Systems & Agriculture  
+- Tourism & Cultural Regeneration  
+
+---
+
+## 🌍 4. Cross-Regional Exchange
+
+Connecting **Europe and Latin America** through:
+- Joint pilot projects  
+- Knowledge-sharing programs  
+- Citizen science initiatives  
+- Virtual and physical residencies  
+
+---
+
+## 💚 5. Institutional Support
+
+The Climate Living Labs initiative aligns with the **European Climate Pact** and the **UN SDGs**.  
+It promotes collaboration between governments, universities, private sector, and communities.
+
+---
+
+📂 See all collaboration materials here:  
+➡️ [Collaboration Folder on GitHub](https://github.com/Globalyx/Climate-Living-Lab/tree/main/collaboration)
 
