@@ -1,3 +1,6 @@
+![Climate Living Labs Banner](https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/Screenshot%202025-11-08%20at%208.44.55%20PM.png?raw=true)
+
+
 # 🌿 Climate Living Labs Wiki
 
 ---
