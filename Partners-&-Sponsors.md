@@ -38,7 +38,7 @@ Our partners and sponsors:
 | **Finca La Huerta Coffee Farm** | Honduras | Regenerative agriculture pilot and carbon traceability model. |
 | **FARES Foundation** | Guatemala | Cultural and environmental restoration initiatives. |
 | **             | Spain / Mexico | Certification body for Coaches4Climate program. |
-| **Meta Partners / VRARA Sweden** | Sweden | Extended Reality innovation and immersive education tools. |
+| **VRARA Sweden** | Sweden | Extended Reality innovation and immersive education tools. |
 | **Regional Universities** | Multiple | Academic collaboration, research, and student engagement. |
 | **Coaches4Climate Network** | Global | Training and mentoring of climate coaches. |
 
