@@ -1,3 +1,23 @@
+<p align="center">
+  <img src="https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/banner_header.jpg?raw=true" alt="Climate Living Labs Banner" width="100%" />
+</p>
+
+<h1 align="center">🌱 Climate Living Labs: From Seed to Shift</h1>
+
+<p align="center">
+  <strong>By Carolina Hedman</strong> <br>
+  Swedish Climate Pact Ambassador (EU) & Founder of <a href="https://www.globalyx.com">Globalyx</a> <br>
+  🌐 <a href="https://www.climatelivinglab.org">www.climatelivinglab.org</a>
+</p>
+
+---
+
+> “We don’t build laboratories. We cultivate living systems of care, courage, and creativity.”  
+> — <em>Carolina Hedman</em>
+
+---
+
+
 # 🌱 Climate Living Labs: From Seed to Shift
 
 **By Carolina Hedman**  
@@ -83,3 +103,15 @@ This section includes:
 - The full **Expected Collaboration Framework**
 - Future **partner and sponsor templates**
 - Official **agreements and reports**
+
+---
+
+<p align="center">
+  <img src="https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/footer_globalyx.png?raw=true" alt="Globalyx Logo" width="220px"/>
+</p>
+
+<p align="center">
+  <sub>© 2025 Globalyx | Climate Living Labs Initiative</sub><br>
+  <sub>Part of the European Climate Pact • From Seed to Shift</sub>
+</p>
+
