@@ -48,8 +48,8 @@ Pillar	Description
 
 🌎 Honduras – Finca La Huerta Coffee Farm
 🇸🇪 Sweden – Arctic Circle Regenerative Pilot
-🇪🇸 Spain – Andalusia Circular Hub
-🇬🇹 Guatemala – Maya Time Restoration Site
+🇪🇸 Spain – Circular Hub
+🇬🇹 Guatemala – Maya Time Restoration Site FARES FOUNDATION
 
 🕊 License
 
