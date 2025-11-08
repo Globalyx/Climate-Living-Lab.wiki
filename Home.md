@@ -55,3 +55,18 @@ Pillar	Description
 
 All documentation is shared under Creative Commons BY-SA 4.0
 Technical materials under MIT License.
+
+📂 Access Collaboration Documents and Templates
+
+All collaboration materials — including MOUs, partner briefs, and official frameworks —
+are available in the collaboration folder of the main Climate Living Lab repository:
+
+➡️ View Collaboration Folder on GitHub
+
+This section includes:
+
+The full Expected Collaboration Framework
+
+Future partner and sponsor templates
+
+Official agreements and reports
