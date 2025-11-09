@@ -20,8 +20,8 @@ You can view all profiles or create your own following the simple steps below.
 | 🌍 Region | 👤 Ambassador | 💡 Focus |
 |------------|---------------|----------|
 | 🇸🇪 Sweden | [Carolina Hedman](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/profiles/Carolina-Hedman.md) | Climate Pact & Regenerative Innovation |
-| 🇭🇳 Honduras | [Ana López](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/profiles/Ana-Lopez.md) | AgriTech & Education |
-| 🇪🇸 Spain | [Luis García](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/profiles/Luis-Garcia.md) | Circular Economy |
+| 🇭🇳 Honduras | [Jorge Lanza ](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/profiles/Ana-Lopez.md) | AgriTech & Education |
+| 🇪🇸 Spain | [Manuel Lira ](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/profiles/Luis-Garcia.md) | Circular Economy |
 
 ➡️ [**View All Ambassador Profiles**](https://github.com/Globalyx/Climate-Living-Lab/tree/main/ambassadors/profiles)
 
