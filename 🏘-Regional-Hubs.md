@@ -9,4 +9,4 @@ Region	Location	Focus	Lead
 🇪🇸 Spain		          Education &    circularity	Partners
 🇬🇹 Guatemala	Maya Time Restoration Site	Heritage & environmental education Globalyx / FARES FOUNDATION
 
-Future hubs may include Dubai ,Costa Rica, Iceland, and El Salvador, focusing on eco-tourism, climate education, and data-driven regeneration.
+Future hubs may include Dubai ,Costa Rica, México, and El Salvador, focusing on eco-tourism, climate education, and data-driven regeneration.
