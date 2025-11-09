@@ -2,7 +2,6 @@
 
 ## 📄 Project Dossier
 
-
 <p align="center">
   <img src="https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/banner_header.jpg?raw=true" alt="Climate Living Labs Banner" width="100%" />
 </p>
@@ -10,16 +9,15 @@
 <h1 align="center">🌱 Climate Living Labs: From Seed to Shift</h1>
 
 <p align="center">
-  <strong>By Carolina Hedman</strong> <br>
-  Swedish Climate Pact Ambassador (EU) & Founder of <a href="https://www.globalyx.com">Globalyx</a> <br>
+  <strong>By Carolina Hedman</strong><br>
+  Swedish Climate Pact Ambassador (EU) & Founder of <a href="https://www.globalyx.com">Globalyx</a><br>
   🌐 <a href="https://www.climatelivinglab.org">www.climatelivinglab.org</a>
 </p>
 
 ---
 
 > “We don’t build laboratories. We cultivate living systems of care, courage, and creativity.”  
-
-
+> — Carolina Hedman
 
 ---
 
@@ -28,7 +26,6 @@
 **Climate Living Labs (CLL)** are hybrid environments — both physical and digital — designed to connect communities, technology, and education for regenerative climate action.
 
 Each Lab starts with a simple gesture — a seed, a reused resource, a collective challenge — and grows into a systemic shift through co-design, creativity, and technology.
-
 
 ---
 
@@ -92,9 +89,9 @@ are available in the **collaboration folder** of the main Climate Living Lab rep
 
 ➡️ [**View Collaboration Folder on GitHub**](https://github.com/Globalyx/Climate-Living-Lab/tree/main/collaboration)
 
-This section includes:
-- The full **Expected Collaboration Framework**
-- Future **partner and sponsor templates**
+This section includes:  
+- The full **Expected Collaboration Framework**  
+- Future **partner and sponsor templates**  
 - Official **agreements and reports**
 
 ---
@@ -108,5 +105,6 @@ This section includes:
   <sub>Part of the European Climate Pact • From Seed to Shift</sub>
 </p>
 
-📄 Read the full project summary: [🌿 Dossier – From Seed to Shift](https://github.com/Globalyx/Climate-Living-Lab/wiki/Dossier-–-From-Seed-to-Shift)
+📄 **Read the full project summary:** [🌿 Dossier – From Seed to Shift](https://github.com/Globalyx/Climate-Living-Lab/wiki/Dossier-–-From-Seed-to-Shift)
+
 
