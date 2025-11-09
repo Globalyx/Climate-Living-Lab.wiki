@@ -2,10 +2,6 @@
 
 ## 📄 Project Dossier
 
-Discover the core concept, structure, and mission of Climate Living Labs:  
-👉 [🌿 Dossier – From Seed to Shift](https://github.com/Globalyx/Climate-Living-Lab/wiki/Dossier-–-From-Seed-to-Shift)
-
-
 
 <p align="center">
   <img src="https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/banner_header.jpg?raw=true" alt="Climate Living Labs Banner" width="100%" />
@@ -24,6 +20,7 @@ Discover the core concept, structure, and mission of Climate Living Labs:
 > “We don’t build laboratories. We cultivate living systems of care, courage, and creativity.”  
 
 
+
 ---
 
 ## 🌍 Overview
@@ -31,6 +28,7 @@ Discover the core concept, structure, and mission of Climate Living Labs:
 **Climate Living Labs (CLL)** are hybrid environments — both physical and digital — designed to connect communities, technology, and education for regenerative climate action.
 
 Each Lab starts with a simple gesture — a seed, a reused resource, a collective challenge — and grows into a systemic shift through co-design, creativity, and technology.
+
 
 ---
 
