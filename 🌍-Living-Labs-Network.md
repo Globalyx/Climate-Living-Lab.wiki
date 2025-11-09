@@ -24,7 +24,7 @@ Each Climate Living Lab operates autonomously but remains connected through shar
 | 🇪🇸 **Spain** |                                | A collaborative space promoting youth education, art, and innovation for sustainability. | Education, Circular Economy, Creativity |
 | 🇬🇹 **Guatemala** | *Maya Time Restoration Site – FARES Foundation* | Cultural and ecological restoration through ancient wisdom and AI-assisted monitoring. | Cultural Heritage, AI, Restoration |
 | 🇨🇷 **Costa Rica** | *Regenerative Tourism Pilot* | Focused on sustainable ecotourism integrating XR experiences for biodiversity awareness. | Tourism, XR, Biodiversity |
-| 🇲🇽 **Mexico** | *Urban Climate Lab* | Developing educational gamified tools for urban sustainability and citizen awareness. | Education, Gamification, Urban Innovation |
+| 🇲🇽 **Mexico** | *Qro. Circular * | Developing SAFE Resilience Community for sustainability and citizen awareness. | Education, Urban Innovation |
 
 ---
 
