@@ -21,7 +21,7 @@ Each Climate Living Lab operates autonomously but remains connected through shar
 |----------|-----------|-------------|--------|
 | 🇭🇳 **Honduras** | *Finca La Huerta Coffee Farm* | A sustainable coffee producer combining traditional agricultural wisdom with regenerative innovation. | Agriculture, Carbon Capture, Education |
 | 🇸🇪 **Sweden** | *Arctic Circle Regenerative Pilot* | Located in Norrbotten, it explores circular innovation, wellbeing, and mental health in extreme climates. | Circular Economy, Mental Health, Tech for Climate |
-| 🇪🇸 **Spain** | *Andalusia Circular Hub* | A collaborative space promoting youth education, art, and innovation for sustainability. | Education, Circular Economy, Creativity |
+| 🇪🇸 **Spain** |                                | A collaborative space promoting youth education, art, and innovation for sustainability. | Education, Circular Economy, Creativity |
 | 🇬🇹 **Guatemala** | *Maya Time Restoration Site – FARES Foundation* | Cultural and ecological restoration through ancient wisdom and AI-assisted monitoring. | Cultural Heritage, AI, Restoration |
 | 🇨🇷 **Costa Rica** | *Regenerative Tourism Pilot* | Focused on sustainable ecotourism integrating XR experiences for biodiversity awareness. | Tourism, XR, Biodiversity |
 | 🇲🇽 **Mexico** | *Urban Climate Lab* | Developing educational gamified tools for urban sustainability and citizen awareness. | Education, Gamification, Urban Innovation |
