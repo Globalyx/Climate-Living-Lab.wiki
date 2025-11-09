@@ -104,3 +104,5 @@ This section includes:
   <sub>Part of the European Climate Pact • From Seed to Shift</sub>
 </p>
 
+📄 Read the full project summary: [🌿 Dossier – From Seed to Shift](https://github.com/Globalyx/Climate-Living-Lab/wiki/Dossier-–-From-Seed-to-Shift)
+
