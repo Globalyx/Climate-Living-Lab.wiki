@@ -49,7 +49,7 @@ Climate Living Labs aligns with:
 |--------|--------|--------|
 | 🇭🇳 **Honduras** | *Finca La Huerta Coffee Farm* | Biodiversity & regenerative agriculture. |
 | 🇸🇪 **Sweden** | *Arctic Circle Regenerative Pilot* | Circular innovation & wellbeing. |
-| 🇪🇸 **Spain** | *Andalusia Circular Hub* | Education, tourism & circular economy. |
+| 🇪🇸 **Spain** |                  | Education, tourism & circular economy. |
 | 🇬🇹 **Guatemala** | *Maya Time Restoration Site* | Cultural & ecological regeneration. |
 
 ---
