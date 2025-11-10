@@ -31,8 +31,6 @@ Region	Ambassadors	Focus
 🌐 Global	3	Partnerships & technology
 
 
-👥 Ambassadors List
-
 Country	Ambassador	Focus
 🇸🇪 Sweden	Carolina Hedman
 	Climate Pact & Regenerative Innovation
@@ -40,17 +38,18 @@ Country	Ambassador	Focus
 🇬🇷 Greece	Ioannis Pappas	Sustainable Tourism
 🇩🇪 Germany	Isabel Arens	Circular Economy
 🇵🇹 Portugal	Amelia Delgado	Blue Economy
+🇪🇸 Spain	Natasha Wahlberg	Tourism & Innovation
+🇬🇷 Greece	Sofia Gialama	Youth Engagement & Education
 🇫🇷 France	Monika Borcikowska	Social Innovation
 🇭🇺 Hungary	Zsuzsanna Lehel	Responsible Gastronomy Foundation
-🇸🇪 Sweden	Krisztina Kovacs-Schreiner	Women in Tech & Inclusion
 🇲🇽 Mexico	Rodrigo Vargas	Circular Design & Smart Cities
 🇲🇽 Mexico	Rafael Jimenez	Food Systems & Social Impact
 🇭🇳 Honduras	Jorge Lanza	AgriTech & Education
 🇸🇻 El Salvador	Alex Romero	VR/AR & Innovation
 🇪🇸 Spain	Manuel Lira	Circular Economy
 🇧🇴 Bolivia	Sergio García Agreda	Cross-Regional Collaboration
-🇮🇳 India	Ashey Sawalkar	Nextarcher Tech
 🇫🇯 Fiji	Sagufta Janif	Community Innovation
+🇮🇳 India	Ashey Sawalkar	Nextarcher Tech
 🇷🇴 Romania	Andreia Olaru	Climate Fresk Sweden
 🇮🇱 Israel	Reuven Farchi	Agrobots & AI for Agriculture
 
