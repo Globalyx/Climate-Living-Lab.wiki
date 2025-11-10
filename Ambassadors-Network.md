@@ -105,4 +105,3 @@ Technical materials: MIT License
 
 “Every act, no matter how small, becomes part of a regenerative future we grow together.”
 — Carolina Hedman
-
