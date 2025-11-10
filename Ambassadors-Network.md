@@ -33,45 +33,45 @@ Region	Ambassadors	Focus
 
 Country	Ambassador	Focus
 🇸🇪 Sweden	Carolina Hedman
----
+
 	Climate Pact & Regenerative Innovation
----
+
 🇬🇷 Greece	Evi Makri	Education & Community Resilience
----
+
 🇬🇷 Greece	Ioannis Pappas	Sustainable Tourism
----
+
 🇩🇪 Germany	Isabel Arens	Circular Economy
----
+
 🇵🇹 Portugal	Amelia Delgado	Blue Economy
----
+
 🇪🇸 Spain	Natasha Wahlberg	Tourism & Innovation
----
+
 🇬🇷 Greece	Sofia Gialama	Youth Engagement & Education
----
+
 🇫🇷 France	Monika Borcikowska	Social Innovation
----
+
 🇭🇺 Hungary	Zsuzsanna Lehel	Responsible Gastronomy Foundation
----
+
 🇲🇽 Mexico	Rodrigo Vargas	Circular Design & Smart Cities
----
+
 🇲🇽 Mexico	Rafael Jimenez	Food Systems & Social Impact
----
+
 🇭🇳 Honduras	Jorge Lanza	AgriTech & Education
----
+
 🇸🇻 El Salvador	Alex Romero	VR/AR & Innovation
----
+
 🇪🇸 Spain	Manuel Lira	Circular Economy
----
+
 🇧🇴 Bolivia	Sergio García Agreda	Cross-Regional Collaboration
----
+
 🇫🇯 Fiji	Sagufta Janif	Community Innovation
----
+
 🇮🇳 India	Ashey Sawalkar	Nextarcher Tech
----
+
 🇷🇴 Sweden	Andreia Olaru	Climate Fresk Sweden
----
+
 🇮🇱 Israel	Reuven Farchi	Agrobots & AI for Agriculture
----
+
 
 🟢 Additional ambassadors will be added as profiles and regional hubs are confirmed.
 
