@@ -22,12 +22,19 @@ Role	Description
 
 🌍 Regional Representation
 Region	Ambassadors	Focus
+
 🇸🇪 Scandinavia	2	Circular innovation & wellbeing
+
 🇪🇸 Southern Europe	3	Tourism, education & youth
+
 🇭🇳 Central America	5	Agriculture & regenerative systems
+
 🇬🇹 Mesoamerica	3	Cultural restoration & biodiversity
+
 🇨🇴 Andean Region	2	Data for climate adaptation
+
 🇧🇷 South America	2	Community resilience & inclusion
+
 🌐 Global	3	Partnerships & technology
 
 
@@ -57,7 +64,9 @@ Country | Ambassador | Focus
 Country	Ambassador	Focus
 🇸🇪 Sweden	[Carolina Hedman](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/profiles/Carolina-Hedman.md)
  · [📄 CV](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/cv/Carolina_Hedman_Climate_Living_Labs_Ambassador_CV.pdf)
-	Climate Pact & Regenerative Innovation
+	
+
+Climate Pact & Regenerative Innovation
 🇬🇷 Greece	Evi Makri	Education & Community Resilience
 🇬🇷 Greece	Ioannis Pappas	Sustainable Tourism
 🇩🇪 Germany	Isabel Arens	Circular Economy
@@ -88,6 +97,8 @@ Country	Ambassador	Focus
 🌿 Expected Collaboration Framework
 
 🎓 Education & Coaches4Climate
+
+
 
 🕊 Join the Network
 
