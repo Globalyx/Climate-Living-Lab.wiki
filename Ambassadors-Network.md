@@ -12,9 +12,14 @@ Each ambassador facilitates local Living Labs, engages municipalities, schools, 
 🧩 Core Roles
 Role	Description
 🌱 Facilitators	Co-design local pilots and promote regenerative practices.
+
 🗺 Connectors	Bridge municipalities, schools, and organizations across borders.
+
 🧠 Educators	Lead workshops under the Coaches4Climate certification.
+
 📊 Storytellers	Document impact through multimedia and community data.
+
+
 🌍 Regional Representation
 Region	Ambassadors	Focus
 🇸🇪 Scandinavia	2	Circular innovation & wellbeing
@@ -24,7 +29,10 @@ Region	Ambassadors	Focus
 🇨🇴 Andean Region	2	Data for climate adaptation
 🇧🇷 South America	2	Community resilience & inclusion
 🌐 Global	3	Partnerships & technology
+
+
 👥 Ambassadors List
+
 Country	Ambassador	Focus
 🇸🇪 Sweden	Carolina Hedman
 	Climate Pact & Regenerative Innovation
