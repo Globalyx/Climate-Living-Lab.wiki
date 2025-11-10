@@ -37,6 +37,30 @@ Each ambassador facilitates **local living labs**, engages **municipalities, sch
 | 🌐 **Global** | 3 | Partnerships & technology |
 
 ---
+---
+
+## 👥 Ambassadors List
+
+| Country | Ambassador |
+|--------|------------|
+| 🇸🇪 Sweden | Carolina Hedman |
+| 🇬🇷 Greece | Evi Makri |
+| 🇬🇷 Greece | Ioannis Pappas |
+| 🇩🇪 Germany | Isabel Arens |
+| 🇵🇹 Portugal | Amelia Delgado |
+| 🇫🇷 France | Monika Borcikowska |
+| 🇭🇺 Hungary | Zsuzsanna Lehel |
+| 🇸🇪 Sweden | Krisztina Kovacs-Schreiner |
+| 🇲🇽 Mexico | Rodrigo Vargas |
+| 🇲🇽 Mexico | Rafael Jimenez|
+| 🇭🇳 Honduras | Jorge Lanza |
+| 🇸🇻 El Salvador | Alex Romero |
+| 🇪🇸 Spain | Manuel Lira |
+| 🇧🇴 Bolivia | Sergio García Agreda |
+
+> Additional ambassadors will be added as profiles and regional hubs are confirmed.
+
+
 
 ## 📘 Resources
 
