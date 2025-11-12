@@ -34,7 +34,7 @@ Country | Ambassador | Focus
 
 Country	Ambassador	Focus
 🇸🇪 Sweden	[Carolina Hedman](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/profiles/Carolina-Hedman.md)
- · [📄 CV](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/cv/Carolina_Hedman_Climate_Living_Labs_Ambassador_CV.pdf)
+ · [📄 CV](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/cv/Carolina_Hedman_Climate_Living_Labs_Ambassador_CV%20.pdf)
 	
 ---
 
