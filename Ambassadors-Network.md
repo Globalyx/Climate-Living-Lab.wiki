@@ -9,35 +9,6 @@ The Climate Ambassadors Network connects 20 leaders across Europe and Latin Amer
 
 Each ambassador facilitates local Living Labs, engages municipalities, schools, and communities, and contributes to shared learning across regions.
 
-🧩 Core Roles
-Role	Description
-🌱 Facilitators	Co-design local pilots and promote regenerative practices.
-
-🗺 Connectors	Bridge municipalities, schools, and organizations across borders.
-
-🧠 Educators	Lead workshops under the Coaches4Climate certification.
-
-📊 Storytellers	Document impact through multimedia and community data.
-
-
-🌍 Regional Representation
-Region	Ambassadors	Focus
-
-🇸🇪 Scandinavia	2	Circular innovation & wellbeing
-
-🇪🇸 Southern Europe	3	Tourism, education & youth
-
-🇭🇳 Central America	5	Agriculture & regenerative systems
-
-🇬🇹 Mesoamerica	3	Cultural restoration & biodiversity
-
-🇨🇴 Andean Region	2	Data for climate adaptation
-
-🇧🇷 South America	2	Community resilience & inclusion
-
-🌐 Global	3	Partnerships & technology
-
-
 
 Country | Ambassador | Focus
 -- | -- | --
