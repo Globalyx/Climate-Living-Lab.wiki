@@ -36,7 +36,7 @@ Country	Ambassador	Focus
 🇸🇪 Sweden	[Carolina Hedman](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/profiles/Carolina-Hedman.md)
  · [📄 CV](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/cv/Carolina_Hedman_Climate_Living_Labs_Ambassador_CV.pdf)
 	
-
+---
 
 🟢 Additional ambassadors will be added as profiles and regional hubs are confirmed.
 
@@ -48,7 +48,7 @@ Country	Ambassador	Focus
 
 🎓 Education & Coaches4Climate
 
-
+---
 
 🕊 Join the Network
 
@@ -70,21 +70,25 @@ Swedish Climate Pact Ambassador (EU)
 
 💚 Globalyx
 
+
+---
 📂 Create or View Ambassador Profiles
 
 Each Climate Ambassador has a public profile in the repository.
 You can view all profiles or create your own following the simple steps below:
 
-Go to the Ambassadors Folder.
+1.-Go to the Ambassadors Folder.
 
-Copy the file named TEMPLATE.md.
+2.-Copy the file named TEMPLATE.md.
 
-Rename it with your full name (e.g., Maria-Gomez.md).
+3.-Rename it with your full name (e.g., Maria-Gomez.md).
 
-Fill in your details (bio, photo, focus area, etc.).
+4.-Fill in your details (bio, photo, focus area, etc.).
 
-Upload your photo to /media/ambassadors/.
+5.-Upload your photo to /media/ambassadors/.
 
+
+---
 ➡️ View All Ambassador Profiles
 
 📜 Licenses
@@ -92,6 +96,8 @@ Upload your photo to /media/ambassadors/.
 Documentation: Creative Commons BY-SA 4.0
 
 Technical materials: MIT License
+
+---
 
 🌍 Connected Hubs
 
