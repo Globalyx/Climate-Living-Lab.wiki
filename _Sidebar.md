@@ -1,10 +1,8 @@
 <p align="center">
-  <img src="https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/climate-living-lab-logo.png?raw=true" width="500">
+<img src="https://raw.githubusercontent.com/Globalyx/Climate-Living-Lab/main/media/climate-living-lab-logo.png" width="500">
 </p>
 
-
 # 🌿 Climate Living Labs Wiki
-
 ---
 
 ### 🏠 [Home](Home)
