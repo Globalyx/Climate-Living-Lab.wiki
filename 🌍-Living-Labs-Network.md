@@ -19,12 +19,12 @@ Each Climate Living Lab operates autonomously but remains connected through shar
 
 | Country | Lab Name | Description | Focus |
 |----------|-----------|-------------|--------|
-| 🇭🇳 **Honduras** | *Finca La Huerta Coffee Farm* | A sustainable coffee producer combining traditional agricultural wisdom with regenerative innovation. | Agriculture, Carbon Capture, Education |
+| 🇭🇳 **Honduras** | A sustainable coffee producer combining traditional agricultural wisdom with regenerative innovation. | Agriculture, Carbon Capture, Education |
 | 🇸🇪 **Sweden** | *Arctic Circle Regenerative Pilot* | Located in Norrbotten, it explores circular innovation, wellbeing, and mental health in extreme climates. | Circular Economy, Mental Health, Tech for Climate |
 | 🇪🇸 **Spain** |                                | A collaborative space promoting youth education, art, and innovation for sustainability. | Education, Circular Economy, Creativity |
 | 🇬🇹 **Guatemala** | *Maya Time Restoration Site – FARES Foundation* | Cultural and ecological restoration through ancient wisdom and AI-assisted monitoring. | Cultural Heritage, AI, Restoration |
 | 🇨🇷 **Costa Rica** | *Regenerative Tourism Pilot* | Focused on sustainable ecotourism integrating XR experiences for biodiversity awareness. | Tourism, XR, Biodiversity |
-| 🇲🇽 **Mexico** | *Qro. Circular * | Developing SAFE Resilience Community for sustainability and citizen awareness. | Education, Urban Innovation |
+| 🇲🇽 **Mexico**  | Developing SAFE Resilience Community for sustainability and citizen awareness. | Education, Urban Innovation |
 
 ---
 
@@ -58,10 +58,11 @@ You can find:
 | Partner / Organization | Contribution |
 |--------------------------|---------------|
 | **Globalyx** | Coordination and development of the Climate Living Labs model. |
-| **Finca La Huerta Coffee Farm (Honduras)** | Regenerative agriculture and carbon traceability. |
 | **FARES Foundation (Guatemala)** | Cultural and educational restoration. |
 | **Regional Universities (Spain, Sweden, Honduras)** | Research, student engagement, and technical validation. |
 | **Coaches4Climate Network** | Capacity building and community education. |
+| **Klimatkollen** | Digital platform for monitoring and visualizing climate emissions data. |
+| **Kalle Klimatkol** | Climate education card game designed to raise awareness and support interactive learning on sustainability. |
 
 ---
 
@@ -75,5 +76,5 @@ You can find:
 ---
 
 📍 *Coordinated by:*  
-**Carolina Hedman – EU Climate Pact Ambassador & Founder, Globalyx**  
+**Carolina Hedman – & Founder, Globalyx**  
 🌐 [www.globalyx.com](https://www.globalyx.com)
