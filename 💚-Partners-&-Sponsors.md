@@ -35,10 +35,10 @@ Our partners and sponsors:
 | Partner / Sponsor | Country | Role / Contribution |
 |--------------------|----------|----------------------|
 | **Globalyx** | Sweden | Coordination, design, and technical management of Climate Living Labs. |
-| **Finca La Huerta Coffee Farm** | Honduras | Regenerative agriculture pilot and carbon traceability model. |
+| **Finca Farm** | Honduras | Regenerative agriculture pilot and carbon traceability model. |
 | **FARES Foundation** | Guatemala | Cultural and environmental restoration initiatives. |
-| **             | Spain / Mexico | Certification body for Coaches4Climate program. |
 | **VRARA Sweden** | Sweden | Extended Reality innovation and immersive education tools. |
+| **Women in Tech Sweden (WIT)** | Sweden | Promoting women’s leadership, digital inclusion, and innovation in climate and technology initiatives. |
 | **Regional Universities** | Multiple | Academic collaboration, research, and student engagement. |
 | **Coaches4Climate Network** | Global | Training and mentoring of climate coaches. |
 
