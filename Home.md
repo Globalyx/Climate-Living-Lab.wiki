@@ -61,7 +61,7 @@ To create a global ecosystem of **learning, experimentation, and regeneration** 
 
 | Country | Pilot | Description |
 |----------|--------|--------------|
-| 🇭🇳 **Honduras** | *Finca La Huerta Coffee Farm* | Sustainable coffee farm integrating biodiversity and regenerative innovation. |
+| 🇭🇳 **Honduras** | *Finca Farm* | Sustainable  farm integrating biodiversity and regenerative innovation. |
 | 🇸🇪 **Sweden** | *Arctic Circle Regenerative Pilot* | Research-based pilot focused on circular innovation and wellbeing. |
 | 🇪🇸 **Spain** | | Circular economy and education hub connecting academia and youth. |
 | 🇬🇹 **Guatemala** | *Maya Time Restoration Site – FARES Foundation* | Cultural and ecological restoration project linking heritage and climate action. |
