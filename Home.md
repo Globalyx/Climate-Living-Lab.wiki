@@ -1,16 +1,3 @@
-Perfecto, Carolina. Aquí tienes **tu README corregido**, eliminando **todas las referencias a:**
-
-* Swedish Climate Pact Ambassador
-* European Climate Pact
-* Climate Pact Europe
-
-También ajusté el cierre para que quede **neutral, institucional y limpio para GitHub / UNICEF / grants**.
-
-Puedes **copiar y reemplazar todo el contenido actual por este**.
-
----
-
-```markdown
 ![Climate Living Labs Banner](https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/Screenshot%202025-11-08%20at%208.44.55%20PM.png?raw=true)
 
 ## 📄 Project Dossier
@@ -74,7 +61,7 @@ To create a global ecosystem of **learning, experimentation, and regeneration** 
 |----------|--------|--------------|
 | 🇭🇳 **Honduras** | *Finca La Huerta Coffee Farm* | Sustainable coffee farm integrating biodiversity and regenerative innovation. |
 | 🇸🇪 **Sweden** | *Arctic Circle Regenerative Pilot* | Research-based pilot focused on circular innovation and wellbeing. |
-| 🇪🇸 **Spain** |  | Circular economy and education hub connecting academia and youth. |
+| 🇪🇸 **Spain** | | Circular economy and education hub connecting academia and youth. |
 | 🇬🇹 **Guatemala** | *Maya Time Restoration Site – FARES Foundation* | Cultural and ecological restoration project linking heritage and climate action. |
 
 ---
@@ -93,7 +80,7 @@ are available in the **collaboration folder** of the main Climate Living Lab rep
 
 ➡️ [**View Collaboration Folder on GitHub**](https://github.com/Globalyx/Climate-Living-Lab/tree/main/collaboration)
 
-This section includes:  
+This section includes:
 
 - The full **Expected Collaboration Framework**  
 - Future **partner and sponsor templates**  
@@ -111,8 +98,16 @@ This section includes:
 
 📄 **Read the full project summary:**  
 [🌿 Dossier – From Seed to Shift](https://github.com/Globalyx/Climate-Living-Lab/wiki/Dossier-–-From-Seed-to-Shift)
-```
 
+---
 
+🌍 Connected Hubs
 
+🇸🇪 Sweden · 🇭🇳 Honduras · 🇪🇸 Spain · 🇬🇹 Guatemala · 🇮🇸 Iceland · 🇨🇷 Costa Rica · 🇸🇻 El Salvador
+
+---
+
+“Every act, no matter how small, becomes part of a regenerative future we grow together.”
+
+— Carolina Hedman
 
