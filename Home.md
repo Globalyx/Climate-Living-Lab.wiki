@@ -1,3 +1,16 @@
+Perfecto, Carolina. Aquí tienes **tu README corregido**, eliminando **todas las referencias a:**
+
+* Swedish Climate Pact Ambassador
+* European Climate Pact
+* Climate Pact Europe
+
+También ajusté el cierre para que quede **neutral, institucional y limpio para GitHub / UNICEF / grants**.
+
+Puedes **copiar y reemplazar todo el contenido actual por este**.
+
+---
+
+```markdown
 ![Climate Living Labs Banner](https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/Screenshot%202025-11-08%20at%208.44.55%20PM.png?raw=true)
 
 ## 📄 Project Dossier
@@ -10,7 +23,7 @@
 
 <p align="center">
   <strong>By Carolina Hedman</strong><br>
-  Swedish Climate Pact Ambassador (EU) & Founder of <a href="https://www.globalyx.com">Globalyx</a><br>
+  Founder of <a href="https://www.globalyx.com">Globalyx</a><br>
   🌐 <a href="https://www.climatelivinglab.org">www.climatelivinglab.org</a>
 </p>
 
@@ -42,16 +55,7 @@ To create a global ecosystem of **learning, experimentation, and regeneration** 
 | 🌍 **Hybrid Spaces** | Physical and digital environments where communities test and prototype climate solutions. |
 | 🤝 **Co-design** | Collective creation with citizens, innovators, and institutions. |
 | 📈 **Scalable Impact** | Expanding local solutions through open knowledge and storytelling. |
-| 🧭 **Climate Ambassadors** | 20 regional leaders documenting and facilitating transformation. |
-
----
-
-## 🌐 Contribution to the European Climate Pact
-
-- 🌱 **Promoting individual actions**  
-- 🏘 **Connecting communities**  
-- 🧭 **Supporting long-term climate leadership**  
-- 💡 **Making the invisible visible** (XR, Data, Gamification)
+| 🧭 **Regional Leaders** | Local facilitators documenting and supporting transformation processes. |
 
 ---
 
@@ -60,7 +64,7 @@ To create a global ecosystem of **learning, experimentation, and regeneration** 
 💚 Join as a **sponsor or mentor**  
 🧠 Contribute with **technology, data, or research**  
 🪴 Launch a **Climate Living Lab** in your region  
-👥 Connect with our **Ambassadors Network**
+👥 Connect with our **global network**
 
 ---
 
@@ -70,7 +74,7 @@ To create a global ecosystem of **learning, experimentation, and regeneration** 
 |----------|--------|--------------|
 | 🇭🇳 **Honduras** | *Finca La Huerta Coffee Farm* | Sustainable coffee farm integrating biodiversity and regenerative innovation. |
 | 🇸🇪 **Sweden** | *Arctic Circle Regenerative Pilot* | Research-based pilot focused on circular innovation and wellbeing. |
-| 🇪🇸 **Spain** |             | Circular economy and education hub connecting academia and youth. |
+| 🇪🇸 **Spain** |  | Circular economy and education hub connecting academia and youth. |
 | 🇬🇹 **Guatemala** | *Maya Time Restoration Site – FARES Foundation* | Cultural and ecological restoration project linking heritage and climate action. |
 
 ---
@@ -90,6 +94,7 @@ are available in the **collaboration folder** of the main Climate Living Lab rep
 ➡️ [**View Collaboration Folder on GitHub**](https://github.com/Globalyx/Climate-Living-Lab/tree/main/collaboration)
 
 This section includes:  
+
 - The full **Expected Collaboration Framework**  
 - Future **partner and sponsor templates**  
 - Official **agreements and reports**
@@ -101,10 +106,13 @@ This section includes:
 </p>
 
 <p align="center">
-  <sub>© 2025 Globalyx | Climate Living Labs Initiative</sub><br>
-  <sub>Part of the European Climate Pact • From Seed to Shift</sub>
+  <sub>© 2025 Globalyx | Climate Living Labs Initiative</sub>
 </p>
 
-📄 **Read the full project summary:** [🌿 Dossier – From Seed to Shift](https://github.com/Globalyx/Climate-Living-Lab/wiki/Dossier-–-From-Seed-to-Shift)
+📄 **Read the full project summary:**  
+[🌿 Dossier – From Seed to Shift](https://github.com/Globalyx/Climate-Living-Lab/wiki/Dossier-–-From-Seed-to-Shift)
+```
+
+
 
 
