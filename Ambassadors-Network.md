@@ -1,11 +1,11 @@
 👥 Climate Ambassadors Network
 
 “Leadership in climate action is not about control — it’s about connection.”
-— Carolina Hedman, Swedish Climate Pact Ambassador (EU)
+— Carolina Hedman, CTCN Climate Expert NAZCA Un Member Project AURORA Climate Expert
 
 🌎 About the Ambassadors
 
-The Climate Ambassadors Network connects 20 leaders across Europe and Latin America who guide, document, and amplify the transformation From Seed to Shift.
+The Climate Ambassadors Network connects leaders across Europe and Latin America who guide, document, and amplify the transformation From Seed to Shift.
 
 Each ambassador facilitates local Living Labs, engages municipalities, schools, and communities, and contributes to shared learning across regions.
 
@@ -14,25 +14,25 @@ Country | Ambassador | Focus
 -- | -- | --
 🇸🇪 Sweden | Carolina Hedman · 📄 CV | Climate Pact & Regenerative Innovation
 🇬🇷 Greece | Evi Makri | Education & Community Resilience
-🇬🇷 Greece | Ioannis Pappas | Sustainable Tourism
-🇩🇪 Germany | Isabel Arens | Circular Economy
 🇵🇹 Portugal | Amelia Delgado | Blue Economy
 🇪🇸 Spain | Natasha Wahlberg | Tourism & Innovation
-🇬🇷 Greece | Sofia Gialama | Youth Engagement & Education
 🇫🇷 France | Monika Borcikowska | Social Innovation
 🇭🇺 Hungary | Zsuzsanna Lehel | Responsible Gastronomy Foundation
-🇲🇽 Mexico | Rodrigo Vargas | Circular Design & Smart Cities
 🇲🇽 Mexico | Rafael Jimenez | Food Systems & Social Impact
-🇭🇳 Honduras | Jorge Lanza | AgriTech & Education
 🇸🇻 El Salvador | Alex Romero | VR/AR & Innovation
 🇪🇸 Spain | Manuel Lira | Circular Economy
 🇧🇴 Bolivia | Sergio García Agreda | Cross-Regional Collaboration
-🇫🇯 Fiji | Sagufta Janif | Community Innovation
+🇫🇯 Fiji | Janice Magnifico| Community Innovation
+🇮🇳 India | Ashey Sawalkar | Nextarcher Tech
+🇷🇴 Romania | Andreia Olaru | Climate Fresk Sweden
+🇮🇱 Israel | Reuven Farchi | Agrobots & AI for Agriculture
+🇫🇯 Fiji | Janice Magnifico| Community Innovation
 🇮🇳 India | Ashey Sawalkar | Nextarcher Tech
 🇷🇴 Romania | Andreia Olaru | Climate Fresk Sweden
 🇮🇱 Israel | Reuven Farchi | Agrobots & AI for Agriculture
 
-Country	Ambassador	Focus
+
+Country	Ambassador Focus
 🇸🇪 Sweden	[Carolina Hedman](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/profiles/Carolina-Hedman.md)
  · [📄 CV](https://github.com/Globalyx/Climate-Living-Lab/blob/main/ambassadors/cv/Carolina_Hedman_Climate_Living_Labs_Ambassador_CV%20.pdf)
 	
@@ -62,7 +62,8 @@ Would you like to become part of the Climate Ambassadors initiative?
 
 Climate Living Labs: From Seed to Shift
 A Globalyx initiative by Carolina Hedman,
-Swedish Climate Pact Ambassador (EU)
+CTCN Climate Expert 
+NAZCA UN member Project
 
 📧 caro@dtswe.com
 
