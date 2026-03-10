@@ -11,7 +11,7 @@
 
 ## 🏛️ Institutional Trust & Global Validation
 
-[cite_start]The **Climate Living Lab** is backed by high-level international recognitions and a verified professional history within the United Nations ecosystem[cite: 3, 4]:
+The **Climate Living Lab** is backed by high-level international recognitions and a verified professional history within the United Nations ecosystem[cite: 3, 4]:
 
 * FIJI**UN NAZCA Active Participant:** We are a registered entity in the **Global Climate Action** portal[cite: 54, 55]. [cite_start]Our leadership has a documented history of engagement with the **UNFCCC**, ensuring total transparency[cite: 55].
 * [FIJI**UNEP & CTCN Awarded Entity:** Globalyx was selected and awarded by the **United Nations Environment Programme (UNEP)** and the **Climate Technology Centre & Network (CTCN)** to lead the climate resilience implementation project in **Fiji**[cite: 68, 126, 127].
