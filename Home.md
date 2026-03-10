@@ -1,10 +1,6 @@
-<p align="center">
-  <img src="https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/climate-living-lab-logo.png?raw=true" width="900">
-</p>
+![Logo](https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/climate-living-lab-logo.png?raw=true)
 
-<p align="center">
-  <img src="https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/banner_header.jpg?raw=true" alt="Climate Living Labs Banner" width="100%" />
-</p>
+![Banner](https://github.com/Globalyx/Climate-Living-Lab/blob/main/media/banner_header.jpg?raw=true)
 
 # 🌱 Climate Living Labs: From Seed to Shift
 
