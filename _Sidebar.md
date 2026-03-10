@@ -1,34 +1,27 @@
-<p align="center">
-<img src="https://raw.githubusercontent.com/Globalyx/Climate-Living-Lab/main/media/climate-living-lab-logo.png" width="300">
-</p>
-
 # 🌿 Climate Living Labs Wiki
 
-### **🏛️ Strategic Foundation**
+### **🏛️ Globalyx Institutional Framework**
 * 🏠 [[Home]]
-* 🏛️ [[Globalyx-Ecosystem-Architecture]] *(NUEVA)*
-* 🌱 [[About-the-Project]]
-* 🧭 [[Vision-&-Purpose]]
-* 🛡️ [[Data-Sovereignty-&-Blockchain]] *(NUEVA)*
+* 🏛️ [[Globalyx-Ecosystem-Architecture]]
+* 🌐 [[UN-NAZCA-Active-Membership]]
+* 🛡️ [[CyberNord-Data-Sovereignty]]
 
-### **🚀 UNICEF Venture Fund (Impact Areas)**
-* 📊 [[Area-1-Accountability-&-Transparency]] *(NUEVA)*
-* 🗳️ [[Area-2-Decentralized-Governance]] *(NUEVA)*
-* 🔓 [[Area-3-Digital-Public-Goods-DPG]] *(NUEVA)*
+### **🚀 UNICEF Venture Fund: Blockchain for Impact**
+* 📊 [[Area-1-Accountability-&-Transparency]]
+* 🗳️ [[Area-2-Decentralized-Governance]]
+* 🔓 [[Area-3-Digital-Public-Goods-DPG]]
 
-### **⚙️ Methodology & Tech Stack**
+### **⚙️ Technical Stack & Science**
 * 🧩 [[Methodology-From-Seed-to-Shift]]
-* 🤖 [[AgroBots-Implementation-in-Labs]] *(NUEVA)*
-* 🎮 [[Gamification-via-Klimakollen]] *(NUEVA)*
-* 🎓 [[Education-&-Coaches4Climate]]
+* 🤖 [[AgroBots-AI-Integration]]
+* 🔬 [[Klimatkoll-Carbon-Metrics]]
+* 🎮 [[Gamification-via-Klimakollen]]
 
-### **🌍 Global Network & Partners**
+### **🌍 Global Network**
 * 👥 [[Ambassadors-Network]]
 * 🌍 [[Living-Labs-Network]]
 * 🏘️ [[Regional-Hubs]]
-* 🤝 [[Collaboration-Framework]]
 * 💚 [[Partners-&-Sponsors]]
-* 🎥 [[Media-Gallery]]
 
 ---
 📂 [Back to Repository](https://github.com/Globalyx/Climate-Living-Lab)
