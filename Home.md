@@ -13,15 +13,15 @@
 
 [cite_start]The **Climate Living Lab** is backed by high-level international recognitions and a verified professional history within the United Nations ecosystem[cite: 3, 4]:
 
-* [cite_start]**UN NAZCA Active Participant:** We are a registered entity in the **Global Climate Action** portal[cite: 54, 55]. [cite_start]Our leadership has a documented history of engagement with the **UNFCCC**, ensuring total transparency[cite: 55].
-* [cite_start]**UNEP & CTCN Awarded Entity:** Globalyx was selected and awarded by the **United Nations Environment Programme (UNEP)** and the **Climate Technology Centre & Network (CTCN)** to lead the climate resilience implementation project in **Fiji**[cite: 68, 126, 127].
-* [cite_start]**Data Sovereignty by CyberNord:** Our infrastructure follows Nordic cybersecurity standards, ensuring that youth and local communities retain full ownership of their data[cite: 10, 101].
+* FIJI**UN NAZCA Active Participant:** We are a registered entity in the **Global Climate Action** portal[cite: 54, 55]. [cite_start]Our leadership has a documented history of engagement with the **UNFCCC**, ensuring total transparency[cite: 55].
+* [FIJI**UNEP & CTCN Awarded Entity:** Globalyx was selected and awarded by the **United Nations Environment Programme (UNEP)** and the **Climate Technology Centre & Network (CTCN)** to lead the climate resilience implementation project in **Fiji**[cite: 68, 126, 127].
+* **Data Sovereignty by CyberNord:** Our infrastructure follows Nordic cybersecurity standards, ensuring that youth and local communities retain full ownership of their data[cite: 10, 101].
 
 ---
 
 ## 🌍 Overview
 
-[cite_start]**Climate Living Labs (CLL)** are hybrid environments — both physical and digital — designed to connect communities, technology, and education for regenerative climate action[cite: 53].
+**Climate Living Labs (CLL)** are hybrid environments — both physical and digital — designed to connect communities, technology, and education for regenerative climate action[cite: 53].
 
 ---
 
@@ -50,7 +50,7 @@
 
 ## 🧠 Global Expertise
 
-[cite_start]Our founder, **Carolina Hedman**, serves as a **Senior Member of AIFOD** (AI for Developing Countries) [cite: 147, 148] [cite_start]and an **Expert Group Member of U4SSC** (United for Smart Sustainable Cities)[cite: 142, 143], ensuring global UN standards.
+Our founder, **Carolina Hedman**, serves as a **Senior Member of AIFOD** (AI for Developing Countries) [cite: 147, 148] and an **Expert Group Member of U4SSC** (United for Smart Sustainable Cities)[cite: 142, 143], ensuring global UN standards.
 
 ---
 
